@@ -1,0 +1,31 @@
+{
+  "name": "driftboard",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -H 0.0.0.0 -p 4000",
+    "build": "next build",
+    "start": "next start -H 0.0.0.0 -p 4000",
+    "seed": "npx tsx src/db/seed.ts"
+  },
+  "dependencies": {
+    "next": "16.2.3",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "better-sqlite3": "^11.7.0",
+    "@supabase/supabase-js": "^2.49.0",
+    "@dnd-kit/core": "6.3.1",
+    "@dnd-kit/sortable": "^10.0.0",
+    "@dnd-kit/utilities": "^3.2.2",
+    "@tanstack/react-query": "5.97.0",
+    "axios": "1.15.0",
+    "date-fns": "4.1.0",
+    "react-icons": "^5.4.0"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.12",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.1.0",
+    "typescript": "^5.7.0"
+  }
+}

@@ -1,0 +1,9 @@
+.card { display: flex; background: var(--color-surface); border-radius: var(--radius-sm); border: 1px solid var(--color-border); overflow: hidden; cursor: grab; transition: box-shadow 0.15s; }
+.card:hover { box-shadow: var(--shadow-md); }
+.priorityBar { width: 4px; flex-shrink: 0; }
+.body { padding: 12px; flex: 1; }
+.title { font-weight: 600; font-size: 13px; margin-bottom: 6px; }
+.meta { display: flex; align-items: center; gap: 8px; font-size: 11px; color: var(--color-text-muted); }
+.priority { text-transform: capitalize; }
+.date { display: flex; align-items: center; gap: 3px; }
+.assignee { margin-top: 6px; font-size: 11px; color: var(--color-accent); font-weight: 500; }

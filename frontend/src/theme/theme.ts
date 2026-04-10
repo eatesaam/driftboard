@@ -1,0 +1,26 @@
+export const theme = {
+  colors: {
+    primary: '#F97316',
+    primaryLight: '#FED7AA',
+    accent: '#8B5CF6',
+    accentLight: '#DDD6FE',
+    success: '#22B8A7',
+    danger: '#FF5C5C',
+    warning: '#FBBF24',
+    bg: '#F8FAFC',
+    surface: '#FFFFFF',
+    surfaceHover: '#F1F5F9',
+    border: '#E2E8F0',
+    textPrimary: '#1F2937',
+    textSecondary: '#64748B',
+    textMuted: '#94A3B8',
+  },
+  gradients: {
+    headerPrimary: 'linear-gradient(135deg, #F97316 0%, #8B5CF6 100%)',
+    panelDark: 'linear-gradient(135deg, #1F2937 0%, #374151 100%)',
+    softSurface: 'linear-gradient(135deg, #FFF7ED 0%, #F5F3FF 100%)',
+  },
+  radius: { sm: '8px', md: '12px', lg: '16px' },
+  shadow: { sm: '0 1px 3px rgba(0,0,0,0.08)', md: '0 4px 12px rgba(0,0,0,0.1)' },
+  font: "'Inter', sans-serif",
+};
